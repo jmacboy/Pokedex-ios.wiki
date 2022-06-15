@@ -1,5 +1,7 @@
 ## Lean Methodology
 
+### 7 Core Concepts
+
 ✓ Eliminating Waste
 
 ✓ Amplifying Learning
