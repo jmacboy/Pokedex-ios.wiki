@@ -1,5 +1,5 @@
 Pokedex Project based on umpontoseis design.
-
+* [4 Ps](https://github.com/jmacboy/Pokedex-ios/wiki/4-Ps)
 # Research notes
 ## Agile methodologies
 * [Feature Driven Development](https://github.com/jmacboy/Pokedex-ios/wiki/Feature-Driven-Development)
