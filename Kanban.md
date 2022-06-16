@@ -5,4 +5,5 @@ This board is composed of the columns:​
 To do​
 In progress ​
 Done ​
-![](https://scrum.mx/informate/kanban/que-es)Notes and reference​
+
+![](https://scrum.mx/informate/kanban/que-es)
