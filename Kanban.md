@@ -6,4 +6,5 @@ To do​
 In progress ​
 Done ​
 
-![](https://scrum.mx/informate/kanban/que-es)
+![](https://images.squarespace-cdn.com/content/v1/5a5977a7f43b55eff1588911/1632238517780-07Y27AQYP0S33AR6CHGH/Tablero-Kanban.png?format=750w)
+
