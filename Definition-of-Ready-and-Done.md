@@ -28,12 +28,11 @@
 * Product Owner accepts the User Story
 * Code is documented
 * Help documentation is updated 
-* Deployed to UAT Environment
+* Promoted to higher level environment
 
 ### Definition of Done for an Epic
 * Acceptance criteria met 
 * Integrated into a clean build 
-*** Promoted to higher level environment** 
 * Automated regression tests pass 
 * Feature level functional tests passed 
 * Non-Functional requirements met 
