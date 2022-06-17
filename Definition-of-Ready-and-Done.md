@@ -28,6 +28,7 @@
 * Product Owner accepts the User Story
 * Code is documented
 * Help documentation is updated 
+* Deployed to UAT Environment
 
 ### Definition of Done for an Epic
 * Acceptance criteria met 
