@@ -29,7 +29,7 @@
 * Code is documented
 * Help documentation is updated 
 
-### Definition of Done for a Feature
+### Definition of Done for an Epic
 * Acceptance criteria met 
 * Integrated into a clean build 
 *** Promoted to higher level environment** 
