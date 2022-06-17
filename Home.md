@@ -4,3 +4,4 @@ Pokedex Project based on umpontoseis design.
 ## Agile methodologies
 * [Feature Driven Development](https://github.com/jmacboy/Pokedex-ios/wiki/Feature-Driven-Development)
 * [Lean Software Deveopment](https://github.com/jmacboy/Pokedex-ios/wiki/Lean-Software-Development)
+* [Scrumban](https://github.com/jmacboy/Pokedex-ios/wiki/Scrumban)
