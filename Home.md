@@ -7,4 +7,4 @@ Pokedex Project based on umpontoseis design.
 * [Scrumban](https://github.com/jmacboy/Pokedex-ios/wiki/Scrumban)
 
 # Epics
-* [Pokemon List] (https://github.com/jmacboy/Pokedex-ios/wiki/Epic-for-Pokemon-list)
+* [Pokemon List](https://github.com/jmacboy/Pokedex-ios/wiki/Epic-for-Pokemon-list)
