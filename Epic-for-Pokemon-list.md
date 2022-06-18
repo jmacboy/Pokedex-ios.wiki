@@ -32,3 +32,26 @@ Shows list of filters for: types, weakness, heights, weights and number range
 
 
 ### Sort Pokemons
+* It should have a title and a short description 
+* It should have following list of options to sort:
+  * Smallest number first
+  * Highest number first
+  * A-Z
+  * Z-A
+* It should show the selected sort option
+* It should be displayed as a pop-up like the picture below
+![image](https://user-images.githubusercontent.com/26168855/174443480-b47f307f-9f98-4546-8ef1-e5d012fa24fe.png)
+
+
+### Advanced Filter
+* It should have a title and a short description 
+* It should have following list of options to filter:
+  * Types: Shows an icon list of pokemon types 
+  * Weaknesses: Shows an icon list of pokemon weaknesses (by type)
+  * Heights: Shows three options (small, medium, tall)
+  * Weights: Shows three options (light, medium, heavy)
+  * Number range: Shows a slider from 1 - 912
+* It should have a Reset and Apply button
+* It should be displayed as a pop-up like the picture below
+![image](https://user-images.githubusercontent.com/26168855/174443865-6c229cb6-4ac3-4b2c-9546-07636c99ffe3.png)
+
