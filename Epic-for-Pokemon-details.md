@@ -12,3 +12,16 @@ As a user, I can view all the important information about the Pokémon that I se
 
 # US About 
 As a user I want to an About section to see a detailed information about any selected Pokémon 
+
+## Acceptance Criteria: 
+* It contains a description about the selected Pokémon 
+* It should have four subsections: 
+
+> * Pokédex Data 
+
+> * It shows information about Species, Height, Weight, Abilities and Weakness 
+
+> * It should look as follows: 
+
+
+
