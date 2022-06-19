@@ -39,6 +39,7 @@ As a user I want to an About section to see a detailed information about any sel
 ![image](https://user-images.githubusercontent.com/20176876/174500046-a028c2ae-68be-43be-8763-14af6f8a5a25.png)
 
 * The complete view should looks as follows
+
 ![image](https://user-images.githubusercontent.com/20176876/174500307-f01ddae3-6887-45be-b4a5-0f00489eccb8.png)
 
 
@@ -62,6 +63,7 @@ As a user I want an stats section to see statistics about any selected Pokémon
 ![image](https://user-images.githubusercontent.com/20176876/174500056-18c443f7-a8c5-4cde-b819-836784f68e96.png)
 
 * The complete view should looks as follows
+
 ![image](https://user-images.githubusercontent.com/20176876/174500327-1e3b8367-4006-4b46-a075-a19dc34ae493.png)
 
 
