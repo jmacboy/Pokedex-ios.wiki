@@ -16,12 +16,9 @@ As a user I want to an About section to see a detailed information about any sel
 ## Acceptance Criteria: 
 * It contains a description about the selected Pokémon 
 * It should have four subsections: 
-
-> * Pokédex Data 
-
-> * It shows information about Species, Height, Weight, Abilities and Weakness 
-
-> * It should look as follows: 
+* Pokédex Data 
+   * It shows information about Species, Height, Weight, Abilities and Weakness 
+   * It should look as follows: 
 
 
 
