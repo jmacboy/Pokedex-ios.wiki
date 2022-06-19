@@ -38,6 +38,8 @@ As a user I want to an About section to see a detailed information about any sel
   * It shows information about the selected Pokémon Location and looks as follows:
 ![image](https://user-images.githubusercontent.com/20176876/174500046-a028c2ae-68be-43be-8763-14af6f8a5a25.png)
 
+![image](https://user-images.githubusercontent.com/20176876/174500307-f01ddae3-6887-45be-b4a5-0f00489eccb8.png)
+
 
 
 # US Stats 
