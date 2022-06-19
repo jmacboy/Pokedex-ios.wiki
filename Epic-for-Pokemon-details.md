@@ -20,5 +20,38 @@ As a user I want to an About section to see a detailed information about any sel
    * It shows information about Species, Height, Weight, Abilities and Weakness 
    * It should look as follows: 
 
+* Trainning 
+   * It shows information about EV Yield, Catch Rate, Base Friendship, Base Exp and Growth Rate 
+   * It should look as follows:
+
+* Breeding 
+  * It shows information about Gender, Egg Groups and Egg Cycles 
+  * It should look as follows
+
+* Location 
+  * It shows information about the selected Pokémon Location and looks as follows:
 
 
+# US Stats 
+As a user I want an stats section to see statistics about any selected Pokémon 
+
+## Acceptance Criteria: 
+
+* It should have two sections: 
+ * Base Stats 
+   * It shows information of the Pokémon Base Stats and a total. 
+   * It shows a brief description about these Base Stats. 
+   * It should look as follows: 
+
+* Type Defenses  
+  * It shows information about Type Defenses of the selected Pokémon. 
+  * It looks as follows
+
+
+# US Evolution 
+As a user I want an Evolution section to see the evolutions about any selected Pokémon 
+
+## Acceptance Criteria: 
+
+* It displays information about the Evolution of the selected Pokémon: 
+* It should look as follows
