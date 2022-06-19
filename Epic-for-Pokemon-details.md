@@ -25,13 +25,19 @@ As a user I want to an About section to see a detailed information about any sel
 * Trainning 
    * It shows information about EV Yield, Catch Rate, Base Friendship, Base Exp and Growth Rate 
    * It should look as follows:
+![image](https://user-images.githubusercontent.com/20176876/174500042-b7db3821-017b-4dfc-9208-2a886f160ba6.png)
+
 
 * Breeding 
   * It shows information about Gender, Egg Groups and Egg Cycles 
   * It should look as follows
+![image](https://user-images.githubusercontent.com/20176876/174500044-0b47a060-4a02-4565-88e1-af81f44da28f.png)
+
 
 * Location 
   * It shows information about the selected Pokémon Location and looks as follows:
+![image](https://user-images.githubusercontent.com/20176876/174500046-a028c2ae-68be-43be-8763-14af6f8a5a25.png)
+
 
 
 # US Stats 
@@ -44,10 +50,14 @@ As a user I want an stats section to see statistics about any selected Pokémon
    * It shows information of the Pokémon Base Stats and a total. 
    * It shows a brief description about these Base Stats. 
    * It should look as follows: 
+![image](https://user-images.githubusercontent.com/20176876/174500050-a9961d96-e98d-4b48-afd7-af27f21b20d3.png)
+
 
 * Type Defenses  
   * It shows information about Type Defenses of the selected Pokémon. 
   * It looks as follows
+![image](https://user-images.githubusercontent.com/20176876/174500056-18c443f7-a8c5-4cde-b819-836784f68e96.png)
+
 
 
 # US Evolution 
@@ -57,3 +67,5 @@ As a user I want an Evolution section to see the evolutions about any selected P
 
 * It displays information about the Evolution of the selected Pokémon: 
 * It should look as follows
+![image](https://user-images.githubusercontent.com/20176876/174500061-3c868f67-cd9b-49af-ab5d-b2a8cbe11b91.png)
+
