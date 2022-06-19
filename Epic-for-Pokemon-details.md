@@ -20,6 +20,7 @@ As a user I want to an About section to see a detailed information about any sel
    * It shows information about Species, Height, Weight, Abilities and Weakness 
    * It should look as follows: 
 
+
 * Trainning 
    * It shows information about EV Yield, Catch Rate, Base Friendship, Base Exp and Growth Rate 
    * It should look as follows:
