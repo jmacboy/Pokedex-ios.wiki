@@ -14,6 +14,8 @@ When these are done, all models are reviewed to come up with the initial model f
 steps. This can be one of the models or one that is a composite of one or more of the
 individual team’s models.
 ## Step 2: Develop a Feature List
+![image](https://user-images.githubusercontent.com/20176876/174499765-878af7b1-9633-4578-9b32-89381fac58a0.png)
+
 Next up is the feature list — all the functionality the product needs to offer.
 To do this, you split the domain model into subdomains that each represent a business
 function. For each subdomain, you then list all the features you require for the product to
