@@ -1,6 +1,6 @@
 As a user, I can view all the important information about the Pokémon that I selected. Once the Pokémon is selected, I will be able to see its information which will be organized in 3 tabs: "About, Stats and evolution" 
 
-
+* The user can view an image of the selected Pokémon with its name, location and type; below that will appear the about, stats and evolution tab 
 * The user can select the about tab 
 * The user can view a brief description of the Pokémon, as well as basic stats of its training, breeding and location 
 * The user can select the stats tab 
