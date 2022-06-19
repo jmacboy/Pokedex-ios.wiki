@@ -52,13 +52,14 @@ As a user I want an stats section to see statistics about any selected Pokémon
 * It should have two sections: 
  * Base Stats 
    * It shows information of the Pokémon Base Stats and a total. 
-   * It shows a brief description about these Base Stats. 
+   * Below statistics, there is a nice explanation about how the min and max values are calculated, simply showing the base level and the max a min values for the EVs and IVs too; these values are used in the calculation formula for every statistic (HP, Attack, etc.).
    * It should look as follows: 
 ![image](https://user-images.githubusercontent.com/20176876/174500050-a9961d96-e98d-4b48-afd7-af27f21b20d3.png)
 
 
 * Type Defenses  
-  * It shows information about Type Defenses of the selected Pokémon. 
+  * It shows information about Type Defenses of the selected Pokémon.
+  * It contains icons that represent every nature in the Pokemon lore. These icons will show the amount of nature effectiveness against it (For example, in the following image the Pokémon has Double Damage to Lighting but only the Half of Damage against Water) 
   * It looks as follows
 ![image](https://user-images.githubusercontent.com/20176876/174500056-18c443f7-a8c5-4cde-b819-836784f68e96.png)
 
