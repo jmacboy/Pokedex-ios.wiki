@@ -19,6 +19,7 @@ As a user I want to an About section to see a detailed information about any sel
 * Pokédex Data 
    * It shows information about Species, Height, Weight, Abilities and Weakness 
    * It should look as follows: 
+![image](https://user-images.githubusercontent.com/20176876/174500031-cf73d161-ed07-4dca-b1c8-eee7abf9b420.png)
 
 
 * Trainning 
