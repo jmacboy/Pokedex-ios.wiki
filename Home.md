@@ -8,3 +8,4 @@ Pokedex Project based on umpontoseis design.
 
 # Epics
 * [Pokemon List](https://github.com/jmacboy/Pokedex-ios/wiki/Epic-for-Pokemon-list)
+* [Pokemon details](https://github.com/jmacboy/Pokedex-ios/wiki/Epic-for-Pokemon-details)
