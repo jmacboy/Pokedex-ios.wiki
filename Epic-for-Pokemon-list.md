@@ -1,9 +1,9 @@
+As an user when I open the app I should be able to see a list of pokemon ordered by pokedex number, and options to filter and search on that list.
+
 # Home Page
 ![image](https://user-images.githubusercontent.com/26168855/174442283-9759a4f0-0464-487d-a393-daf6e8a55788.png)
-* It should have three options for filtering
-* The first screen should have the App Title with a short description 
-* It should have a search bar that will search by pokemon name
-* It should have a pokemon list
+The first screen should have the App Title with a short description, below it should have a search bar that will search by pokemon name
+It should show the pokemon list with a search bar and three options for filtering at the top.
 
 ## Pokemon List
 * Each pokemon item should have a number, name, type(s) and an image (like the picture below)
