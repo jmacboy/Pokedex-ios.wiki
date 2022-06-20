@@ -28,6 +28,7 @@ Shows list of filters for: types, weakness, heights, weights and number range
 * It should show a collection of the generations
 * It should show the selected generation of pokemons displayed on the list
 * It should be displayed as a pop-up like the picture below
+
 ![image](https://user-images.githubusercontent.com/26168855/174443238-03dd1679-0edf-4965-ba64-ecebc66d3441.png)
 
 
