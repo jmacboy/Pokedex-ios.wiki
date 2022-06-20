@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/65177175/174500613-cdb97007-2f9a-4772-bb8f-c68aa99536a5.png)
+
 As a user, I can view all the important information about the Pokémon that I selected. Once the Pokémon is selected, I will be able to see its information which will be organized in 3 tabs: "About, Stats and evolution" 
 
 * The user can view an image of the selected Pokémon with its name, location and type; below that will appear the about, stats and evolution tab 
