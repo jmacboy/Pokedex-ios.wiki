@@ -53,14 +53,21 @@ When pressing any of the options, the pokemon list should display the results or
 If there's any option previously selected, it should be marked as red.
 
 ### Advanced Filter
-* It should have a title and a short description 
-* It should have following list of options to filter:
+
+![image](https://user-images.githubusercontent.com/26168855/174443865-6c229cb6-4ac3-4b2c-9546-07636c99ffe3.png)
+
+When pressing the advanced filter button, a pop-up should be displayed like the picture above.
+The pop-up should have a title, a short description and the following list of options to filter:
   * Types: Shows an icon list of pokemon types 
   * Weaknesses: Shows an icon list of pokemon weaknesses (by type)
   * Heights: Shows three options (small, medium, tall)
   * Weights: Shows three options (light, medium, heavy)
   * Number range: Shows a slider from 1 - 912
-* It should have a Reset and Apply button
-* It should be displayed as a pop-up like the picture below
-![image](https://user-images.githubusercontent.com/26168855/174443865-6c229cb6-4ac3-4b2c-9546-07636c99ffe3.png)
+Also it should have a Reset and Apply button.
+
+When pressing the apply button, the pokemon list should reflect the filtered information.
+
+When pressing the reset button, the pokemon list should return to its original state.
+
+If there's any filter previously selected, it should be marked as in the design.
 
