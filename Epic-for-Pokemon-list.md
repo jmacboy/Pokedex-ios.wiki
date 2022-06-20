@@ -29,9 +29,12 @@ Shows list of filters for: types, weakness, heights, weights and number range
 ### Filter by Generation
 ![image](https://user-images.githubusercontent.com/26168855/174443238-03dd1679-0edf-4965-ba64-ecebc66d3441.png)
 
-When pressing the filter by generation button, a pop-up should be displayed like the picture above
+When pressing the filter by generation button, a pop-up should be displayed like the picture above.
+
 The pop-up should have a title, a short description and a collection of the generations shown in a list of 2 columns.
+
 If there's a generation selected, it should be marked as red.
+
 When any generation is pressed, the pokemon list should filter the pokemon by that generation.
 
 
