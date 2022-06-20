@@ -6,7 +6,10 @@ As a user, I can view all the important information about the Pokémon that I se
 * When the user selects the about tab, it shows a brief description of the Pokémon, as well as basic stats of its training, breeding and location 
 * When the user selects the stats tab, it shows detailed statistics of the selected Pokémon, such as its stats with some icons and progress bars to enhance the user experience and a graphic description of the pokemon type defenses.
 * When the user selects the evolution tab it shows the required levels to transition to a higher evolution, this view contains the corresponding Pokémon images to show to the user how the Pokémon looks in each evolution level 
-* The user is able to expand the selected tab by dragging up the tab, so it will fill almost the complete screen for a better vision 
+* The user is able to expand the selected tab by dragging up the tab, so it will fill almost the complete screen for a better vision as shown in the image below
+
+![imagen](https://user-images.githubusercontent.com/1596425/174637873-0b003400-c04a-4cc2-a244-2b22a144144b.png)
+
 * The user is able to scroll down in any tab, in case there is no more content it will only show a blank space and the scroll will stop. 
 
 # US Overview
