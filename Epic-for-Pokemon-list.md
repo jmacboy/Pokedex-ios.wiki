@@ -2,6 +2,7 @@ As an user when I open the app I should be able to see a list of pokemon ordered
 
 # Home Page
 ![image](https://user-images.githubusercontent.com/26168855/174442283-9759a4f0-0464-487d-a393-daf6e8a55788.png)
+
 The first screen should have the App Title with a short description, below it should have a search bar that will search by pokemon name
 It should show the pokemon list with a search bar and three options for filtering at the top.
 
