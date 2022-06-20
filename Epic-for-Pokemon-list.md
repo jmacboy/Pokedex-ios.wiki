@@ -8,6 +8,7 @@ After that it should show the pokemon list with a search bar and three options f
 
 ## Pokemon List
 * Each pokemon item should have a number, name, type(s) and an image (like the picture below)
+* The pokemon list will reflect every change on the filters or search bar results
 ![image](https://user-images.githubusercontent.com/26168855/174442588-8b48ee6c-562c-489c-9dba-e5d9d4196c6a.png)
 
 ## Filters
