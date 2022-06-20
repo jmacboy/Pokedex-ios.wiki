@@ -39,16 +39,18 @@ When any generation is pressed, the pokemon list should filter the pokemon by th
 
 
 ### Sort Pokemons
-* It should have a title and a short description 
-* It should have following list of options to sort:
+
+![image](https://user-images.githubusercontent.com/26168855/174443480-b47f307f-9f98-4546-8ef1-e5d012fa24fe.png)
+
+When pressing the sort by button, a pop-up should be displayed like the picture above.
+The pop-up should have a title, a short description and the following list of options to sort by:
   * Smallest number first
   * Highest number first
   * A-Z
   * Z-A
-* It should show the selected sort option
-* It should be displayed as a pop-up like the picture below
-![image](https://user-images.githubusercontent.com/26168855/174443480-b47f307f-9f98-4546-8ef1-e5d012fa24fe.png)
+When pressing any of the options, the pokemon list should display the results ordered by the selected option.
 
+If there's any option previously selected, it should be marked as red.
 
 ### Advanced Filter
 * It should have a title and a short description 
