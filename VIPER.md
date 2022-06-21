@@ -7,11 +7,11 @@
 * it's best used in large projects of high complexity.
 
 ### V.I.P.E.R
-* View: Send the user's actions to the presenter and to teach what the presenter tells it.
-* Interactor: The interactor is responsible for pulling data from the model layer, and its implementation is completely independent of the user interface.
-* Presenter: Its responsibility is to take data from the interactor into user actions.
-* Entity: Contains the basic model of objects used by the interactor.
-* Router: It has all the navigational logic to describe what the display wants to show and when it wants to show it.
+* **View:** Send the user's actions to the presenter and to teach what the presenter tells it.
+* **Interactor:** The interactor is responsible for pulling data from the model layer, and its implementation is completely independent of the user interface.
+* **Presenter:** Its responsibility is to take data from the interactor into user actions.
+* **Entity:** Contains the basic model of objects used by the interactor.
+* **Router:** It has all the navigational logic to describe what the display wants to show and when it wants to show it.
 
 ### Advantages of VIPER
 * Simplifies complex projects.
