@@ -23,4 +23,8 @@
 * Easy to add new features.
 * Makes the codebase looks similar.
 
+### How it Works
+
+![VIPER](https://user-images.githubusercontent.com/107278558/174724251-6e07cf42-afef-4fd8-aa7c-a6a8a8618318.png)
+
 
