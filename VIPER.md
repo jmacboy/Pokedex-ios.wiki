@@ -25,6 +25,7 @@
 
 ### How it Works
 
-https://camo.githubusercontent.com/c33c095fbfcdfa752d33fe15ece4b9fc503ef5334888f26418faf1a743fcc896/68747470733a2f2f692e696d6775722e636f6d2f515539696a70432e706e67
+![image](https://user-images.githubusercontent.com/107278558/174724562-92c33d31-e780-4ca0-b07d-457981c132e4.png)
+
 
 
