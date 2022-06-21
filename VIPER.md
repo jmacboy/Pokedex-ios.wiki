@@ -25,6 +25,6 @@
 
 ### How it Works
 
-![VIPER](https://user-images.githubusercontent.com/107278558/174724251-6e07cf42-afef-4fd8-aa7c-a6a8a8618318.png)
+https://camo.githubusercontent.com/c33c095fbfcdfa752d33fe15ece4b9fc503ef5334888f26418faf1a743fcc896/68747470733a2f2f692e696d6775722e636f6d2f515539696a70432e706e67
 
 
