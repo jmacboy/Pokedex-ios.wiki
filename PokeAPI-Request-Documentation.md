@@ -18,7 +18,7 @@ This query contains the basic information for main page.
 
 ```
 query homePageQuery {
-  species: pokemon_v2_pokemonspecies(limit: 1) {
+  species: pokemon_v2_pokemonspecies(order_by: {id: asc}) {
     id
     name
     generation: pokemon_v2_generation {
@@ -39,6 +39,7 @@ query homePageQuery {
     }
   }
 }
+
 
 
 ```
