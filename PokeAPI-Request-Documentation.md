@@ -26,7 +26,6 @@ query homePageQuery {
       name
     }
     pokemon_details: pokemon_v2_pokemons(order_by: {id: asc}, limit: 1) {
-      id
       name
       height
       weight
@@ -39,6 +38,7 @@ query homePageQuery {
     }
   }
 }
+
 
 
 
@@ -59,7 +59,6 @@ The result of this query is as follows:
         },
         "pokemon_details": [
           {
-            "id": 1,
             "name": "bulbasaur",
             "height": 7,
             "weight": 69,
@@ -83,4 +82,9 @@ The result of this query is as follows:
     ]
   }
 }
+```
+The image for the pokemon is retrieved from a URL that is 
+
+```
+"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/\(pokemonSpecie.id).png"
 ```
