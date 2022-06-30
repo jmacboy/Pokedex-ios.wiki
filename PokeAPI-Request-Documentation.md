@@ -17,18 +17,31 @@ Base url is [https://beta.pokeapi.co/graphql/v1beta](https://beta.pokeapi.co/gra
 This query contains the basic information for main page.
 
 ```
-query finalQuery {
-  pokemon_v2_pokemon(limit: 898) {
+query homePageQuery {
+query homePageQuery {
+  species: pokemon_v2_pokemonspecies(limit: 1) {
     id
     name
-    pokemon_v2_pokemontypes {
-      pokemon_v2_type {
-        id
-        name
+    generation: pokemon_v2_generation {
+      id
+      name
+    }
+    pokemon_details: pokemon_v2_pokemons(order_by: {id: asc}, limit: 1) {
+      id
+      name
+      height
+      weight
+      types: pokemon_v2_pokemontypes {
+        type: pokemon_v2_type {
+          id
+          name
+        }
       }
     }
   }
 }
+
+
 ```
 In this case we are setting a limit for the results because we are fetching all the available pokemon with complete information.
 
@@ -36,16 +49,34 @@ The result of this query is as follows:
 ```json
 {
   "data": {
-    "pokemon_v2_pokemon": [
+    "species": [
       {
-        "id": 891,
-        "name": "kubfu",
-        "pokemon_v2_pokemontypes": [
+        "id": 1,
+        "name": "bulbasaur",
+        "generation": {
+          "id": 1,
+          "name": "generation-i"
+        },
+        "pokemon_details": [
           {
-            "pokemon_v2_type": {
-              "id": 2,
-              "name": "fighting"
-            }
+            "id": 1,
+            "name": "bulbasaur",
+            "height": 7,
+            "weight": 69,
+            "types": [
+              {
+                "type": {
+                  "id": 12,
+                  "name": "grass"
+                }
+              },
+              {
+                "type": {
+                  "id": 4,
+                  "name": "poison"
+                }
+              }
+            ]
           }
         ]
       }
@@ -53,28 +84,3 @@ The result of this query is as follows:
   }
 }
 ```
-
-### **Request for pagination**
-If pagination is required, we should add two fields so we can specify the number of items displayed per request and the item number from where the request is going to start. These fields are:
-
-- limit: number of items
-- offset: starter item number
-
-The final query will look like this:
-```
-query finalQueryForPagination {
-  pokemon_v2_pokemon(limit: 20, offset: 0, order_by: {id: asc}, where: {id: {_lte: 898}}) {
-    id
-    name
-    pokemon_v2_pokemontypes {
-      pokemon_v2_type {
-        id
-        name
-      }
-    }
-  }
-}
-```
-In this case there is also a *where* condition that fetch all the pokemon less than/equal to 898 that is the last pokemon with available information. Also the result of this query will be same as the previous request.
-
-## **Requests for advanced filters**
