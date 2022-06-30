@@ -18,7 +18,6 @@ This query contains the basic information for main page.
 
 ```
 query homePageQuery {
-query homePageQuery {
   species: pokemon_v2_pokemonspecies(limit: 1) {
     id
     name
