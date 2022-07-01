@@ -28,6 +28,13 @@ After the instalation we create the files we'll be using. In this case ViewContr
 
 And we run it:
 
+![image](https://user-images.githubusercontent.com/58597644/176925627-ca1abbdd-48c2-43c6-929b-d5fcf272e8bd.png)
+
+![image](https://user-images.githubusercontent.com/58597644/176925633-d1da87c1-a295-46ac-bb6c-a3642d3181ff.png)
+
+![image](https://user-images.githubusercontent.com/58597644/176925647-80a1b6b8-bc9e-4c2b-b49d-af8fdaa75fbb.png)
+
+
 ![image](https://user-images.githubusercontent.com/58597644/176901948-c7a8e59d-37ae-4157-a05c-e5f5e5a1574c.png)
 
 ![image](https://user-images.githubusercontent.com/58597644/176902205-026453e6-58de-425e-930a-3a6068fe426c.png)
