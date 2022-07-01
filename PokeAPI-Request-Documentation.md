@@ -88,3 +88,28 @@ The image for the pokemon is retrieved from a URL that is
 ```
 "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/\(pokemonSpecie.id).png"
 ```
+
+## **Configuring Swift Project**
+
+For the queries with GraphQL we are going to need Apollo Package installed in the project. For this purpose, the required library link is: 
+```
+https://github.com/apollographql/apollo-ios
+```
+
+![image](https://user-images.githubusercontent.com/26168855/176915911-6b24ebdf-3347-4431-a33c-ca9e11a91c98.png)
+
+And select Apollo
+
+![image](https://user-images.githubusercontent.com/26168855/176916059-0e62c49c-7015-4519-b4d3-13f34588f125.png)
+
+Apollo Package offers a code generation tool. Using this tool Apollo will automatically generate the structure for the response using as a base a *schema.json* file that contains the GraphQL schema from the target that will be performed using a script inside the project. If you want to get the schema, please follow [this link](https://www.apollographql.com/docs/ios/downloading-schema/). 
+
+The next step for getting the generated file is to have a file with a *.graphql* extension. This file will help the tool generate the necessary structure for the class that we will be using. The content of the file are all of the queries that we are going to use. For the code generation process, there is a step-by-step tutorial on [Apollo Website](https://www.apollographql.com/docs/ios/installation/#5-add-a-code-generation-build-step).
+
+All the generated file is what we are going to use in order to make the request using Apollo.
+
+
+
+
+
+
