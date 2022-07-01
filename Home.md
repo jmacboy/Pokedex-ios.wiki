@@ -11,3 +11,4 @@ Pokedex Project based on umpontoseis design.
 * [Pokemon details](https://github.com/jmacboy/Pokedex-ios/wiki/Epic-for-Pokemon-details)
 # Documentation
 * [PokeAPI Request Documentation](https://github.com/jmacboy/Pokedex-ios/wiki/PokeAPI-Request-Documentation)
+* [SwiftEntryKit](https://github.com/jmacboy/Pokedex-ios/wiki/SwiftEntryKit-for-PopUp)
