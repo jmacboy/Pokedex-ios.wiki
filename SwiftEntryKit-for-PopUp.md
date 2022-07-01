@@ -8,7 +8,9 @@ It's simple, just couple commands needed:
 To integrate SwiftEntryKit into Xcode project using CocoaPods, specify it in your Podfile:
 
 `source 'https://github.com/cocoapods/specs.git'`
+
 `platform :ios, '9.0'`
+
 `use_frameworks!`
 
 `pod 'SwiftEntryKit', '2.0.0'`
