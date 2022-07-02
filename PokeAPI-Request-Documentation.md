@@ -104,12 +104,44 @@ And select Apollo
 
 Apollo Package offers a code generation tool. Using this tool Apollo will automatically generate the structure for the response using as a base a *schema.json* file that contains the GraphQL schema from the target that will be performed using a script inside the project. If you want to get the schema, please follow [this link](https://www.apollographql.com/docs/ios/downloading-schema/). 
 
-The next step for getting the generated file is to have a file with a *.graphql* extension. This file will help the tool generate the necessary structure for the class that we will be using. The content of the file are all of the queries that we are going to use. For the code generation process, there is a step-by-step tutorial on [Apollo Website](https://www.apollographql.com/docs/ios/installation/#5-add-a-code-generation-build-step).
+The next step for getting the generated file is to have a file with a *.graphql* extension, the file has to be inside the current project. This file will help the tool generate the necessary structure for the class that we will be using. The content of the file are all of the queries that we are going to use.
 
-All the generated file is what we are going to use in order to make the request using Apollo.
+For the code generation process, there is a step-by-step tutorial on [Apollo Website](https://www.apollographql.com/docs/ios/installation/#5-add-a-code-generation-build-step). This generated file is what we are going to use in order to make the request using Apollo.
 
+*Note: the .graphql and the generated file is always required even if we don't use the code generation tool. It is not necessary to use the code generation tool within the project, it is possible to copy the file from a different project*
 
+### **Sending GraphQL Requests using Apollo**
 
+First, we will create a network manager that has a *shared* singleton and the *ApolloClient* with the destination URL
 
+```swift
+import Foundation
+import Apollo
+
+class NetworkManager {
+  static let shared = NetworkManager()
+  lazy var apollo = ApolloClient(url: URL(string: "https://beta.pokeapi.co/graphql/v1beta")!)
+}
+```
+
+And to call the request using the query, we have to use the generated file using the *fetch* method from ApolloClient
+
+```swift
+NetworkManager.shared.apollo.fetch(query: HomePageQuery()) { data in
+    switch data {
+    case .success(let graphResult):
+      // handle result
+      DispatchQueue.main.async {
+        completion(.success(graphResult))
+      }
+    case .failure(let error):
+      // handle error
+      DispatchQueue.main.async {
+          completion(.failure(error))
+      }
+    }
+}
+```
+*Note: the graphResult contains the result with the fields showed in [this section](#Request-for-HomePage)*
 
 
