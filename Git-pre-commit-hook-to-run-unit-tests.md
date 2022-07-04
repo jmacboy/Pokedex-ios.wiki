@@ -11,6 +11,6 @@ Before setup the pre-commit hook is necessary to have been selected any signing 
 At first is necessary to make these files executables, so we should open a terminal and move us inside the hook folder and run:
 > `chmod +x install-hooks.bash pre-commit.bash`
 
-Finally, once we run the command above we need to run the _install-hooks.bash_ script which will generate a linked file in the  _.git/hooks_ folder that will point to the _pre-commit.bash_, so if we need to change the _pre-commit.bash_ script we just need to modify this file.
+Finally, once we run the command above we need to run the _install-hooks.bash_ script which will generate a linked file in the  _.git/hooks_ folder named _pre-commit_ that will point to the _pre-commit.bash_, so if we need to change the _pre-commit_ script we just need to modify _pre-commit.bash_ file.
 
 
