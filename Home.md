@@ -12,3 +12,4 @@ Pokedex Project based on umpontoseis design.
 # Documentation
 * [PokeAPI Request Documentation](https://github.com/jmacboy/Pokedex-ios/wiki/PokeAPI-Request-Documentation)
 * [SwiftEntryKit](https://github.com/jmacboy/Pokedex-ios/wiki/SwiftEntryKit-for-PopUp)
+* [Git pre-commit hook for Unit Tests](https://github.com/jmacboy/Pokedex-ios/wiki/Git-pre-commit-hook-to-run-unit-tests)
