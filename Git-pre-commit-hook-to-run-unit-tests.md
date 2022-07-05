@@ -2,7 +2,7 @@
 As you notice there is a new folder called hooks in the root of the project. It contains two bash scripts, the first one called _install-hooks.bash_ and the second one is the _pre-commit.bash_ which needs to be executed by git before we commit anything.
 
 * **pre-commit.bash** contains the next code:
-
+```
 #!/bin/bash
  echo “------------ Running pre-commit hook------------”
  xcodebuild -quiet -project Pokedex_ios.xcodeproj -scheme "Pokedex_ios" -destination 'platform=iOS Simulator,name=iPhone 13 Pro,OS=15.5' test
@@ -10,7 +10,7 @@ As you notice there is a new folder called hooks in the root of the project. It 
   echo “------------TESTS MUST PASS BEFORE COMMIT!!!------------”
   exit 1
  fi
-
+```
 Note: you can use -workspace and YourWorkspace.xcworkspace instead of project if you’re using a workspace.
 
 ## Requisites
